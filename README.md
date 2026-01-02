@@ -14,7 +14,7 @@ This project aims to build an accurate classification model that can identify fr
 
 ## 📊 Dataset
 
-- The dataset contains 284,807 records with 30 input features and 1 target label.
+- The dataset contains **284,807 records** with **30 input features** and **1 target label**.
 - Target variable: **Class**
   - `0`: Legitimate transaction  
   - `1`: Fraudulent transaction
@@ -43,9 +43,9 @@ This project aims to build an accurate classification model that can identify fr
 ---
 
 ### 2. Exploratory Data Analysis (EDA)
-- Class imbalance analysis
-- Distribution of transaction amounts
-- Feature-level inspection
+- Analysis of class distribution to understand data imbalance
+- Distribution analysis of numerical features
+- Relationship between features and the target label (`Class`)
 
 ---
 
@@ -91,7 +91,7 @@ After comparison, **XGBoost Classifier** achieved the best overall performance.
 ### 6. Final Model
 - XGBoost Classifier was selected as the final model
 - The model was retrained on the **full dataset** using the same optimized hyperparameters
-- The trained model, along with the scaler was saved using **pickle** for use within the Streamlit application
+- The trained model, along with the scaler, was saved using **pickle** for use within the Streamlit application
 
 ---
 
